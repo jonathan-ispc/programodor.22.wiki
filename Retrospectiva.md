@@ -1,0 +1,3 @@
+Para finalizar con la propuesta integradora, como primer punto a mencionar, no pudimos continuar la totalidad de los integrantes con el desarrollo del módulo. Entre los miembros que quedamos, establecimos comunicaciones vía Whatsapp para analizar los puntos de la entrega y culminar con la misma. Cabe aclarar que debimos revisar el material dado en las clases ya que olvidamos algunos conceptos por la falta de práctica. 
+Para finalizar podemos decir que debemos seguir adquiriendo conocimientos de manera progresiva y continua, con foco en la práctica para llegar a buenos resultados e ir mejorando permanentemente.
+
